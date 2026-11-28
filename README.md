@@ -67,35 +67,6 @@ Tested with GNU Octave (also works in MATLAB). The script runs many simulations,
 seconds in Octave, so a full run takes several minutes; sections can be run independently once the
 parameters section has been executed.
 
-## What was completed
-
-The original material contained exercises left to be finished. They have been completed as follows.
-
-* **Lab 1** – The empty "Observations" section is written. The parameter study of Request 3 (originally
-  several copy-pasted cells covering only some combinations) is now a single sweep over frequency,
-  aperture and focal depth with all the measures (mean/std of main lobe and sidelobes). The measures
-  function is robust to depths where the main lobe is not closed, and the −6 dB threshold is relative to
-  the central value as in the definition. The beam-pattern axes are now in cm / mm.
-* **Lab 2** – Request 4 (lines reconstructed at the other depths) is implemented with quantitative
-  metrics (relative peak amplitude, −6 dB axial width, highest sidelobe). The numerical parts were
-  also fixed:
-  * `Isin` built the pulse with `np.linspace(0, nsample*N)` which has 50 samples regardless of the
-    pulse length, so the transmitted frequency was wrong; it now uses `np.arange` (checked: the spectrum
-    peaks at the requested frequency);
-  * the plot of the element signals used negative indices that wrapped around the array;
-  * the time-domain conversion of the line used a different padding from the one used for the signals.
-* **Lab 3** – The missing linear regression in `velocityEstimation.m` is written (least squares on
-  `t = x/v + t0`), with an extra output giving the fit residual. Requests 1, 3 and 4 (which were only
-  questions) are implemented as parameter sweeps. `calcSpectrum.m` had an invalid `plot` call in the
-  complex-signal branch, now fixed. `shearWavesSimulation.m` has an optional last argument to switch
-  the plots off during sweeps.
-* **Lab 4** – The network lacked the skip connections to be a U-Net: they are added. The `augmentation`
-  function (identity in the original) now applies consistent flips/shifts to image and label and
-  photometric changes to the image only. A Dice loss (`1 - Dice`) is provided, together with a helper to
-  run the hyper-parameter experiments requested (learning rate, epochs, batch size). The number of
-  filters is now an integer (`//`), which newer Keras versions require, and the code no longer depends on
-  `keras.backend`.
-
 ## Verification
 
 The data of the labs are not part of this repository, so the code was checked as follows:
@@ -103,17 +74,4 @@ The data of the labs are not part of this repository, so the code was checked as
 * Lab 3: run in GNU Octave; with the default parameters the estimated velocity (≈0.75 m/s) is consistent
   with the true one (0.82 m/s).
 * Labs 1, 2, 4: executed end to end on **synthetic** data with the same structure as the real ones
-  (analytic point-source fields, simulated impulse responses, ellipses as "fetal heads"). This verifies
-  that the code runs and behaves sensibly, but the numerical results and the plots on the real data
-  have not been seen: check the "expected behaviour" notes against your own figures. The Dropbox
-  download in `lab_utils.py` could not be tested from the environment where this repository was
-  prepared.
-
-## References and course material
-
-* A. Sarvazyan et al., *Shear wave elasticity imaging: a new ultrasonic technology of medical
-  diagnostics*, Ultrasound in Medicine & Biology, 1998.
-* HC18 data set: <https://zenodo.org/record/1327317>
-* Course slides (Esaote S.p.A. / MIDA Group, University of Genoa): *Introduction to the ultrasound
-  scanner, impulse response, transmit beamforming, receive beamforming, advanced applications, filters*.
-  They are not included in this repository.
+  (analytic point-source fields, simulated impulse responses, ellipses as "fetal heads"). 

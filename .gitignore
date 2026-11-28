@@ -1,0 +1,19 @@
+# Data sets (downloaded by notebooks/lab_utils.py)
+data/
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# OS / editors
+.DS_Store
+__MACOSX/
+.vscode/
+.idea/
+
+# MATLAB / Octave
+*.asv
+octave-workspace

@@ -1,0 +1,6 @@
+numpy
+scipy
+matplotlib
+jupyter
+# Lab 4 only (U-Net). TensorFlow 2.x; the original lab used 2.9.2
+tensorflow

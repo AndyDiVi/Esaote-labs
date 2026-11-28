@@ -4,9 +4,6 @@ Lab exercises of the ultrasound-imaging course held by Esaote S.p.A. engineers a
 (MIDA Group). The labs cover the whole chain of an ultrasound scanner: transmit beam forming,
 receive beamforming (delay and sum), shear-wave elastography and deep-learning segmentation.
 
-All the code and comments are in English. Unfinished parts of the original lab material have been
-completed (see [What was completed](#what-was-completed)).
-
 ## Repository layout
 
 ```

@@ -1,7 +1,15 @@
 # Ultrasound Imaging Lab – Esaote course
 
-<img width="401" height="289" alt="download (1)" src="https://github.com/user-attachments/assets/3f4f81c0-df2e-4bbb-9f15-ca7121520cde" />
-<img width="953" height="353" alt="download" src="https://github.com/user-attachments/assets/68d6966d-bd9e-49c1-83bf-3b5fe68fb31d" />
+<table>
+  <tr>
+    <td width="30%">
+      <img src="https://github.com/user-attachments/assets/3f4f81c0-df2e-4bbb-9f15-ca7121520cde" width="100%">
+    </td>
+    <td width="70%">
+      <img src="https://github.com/user-attachments/assets/68d6966d-bd9e-49c1-83bf-3b5fe68fb31d" width="100%">
+    </td>
+  </tr>
+</table>
 
 Lab exercises of the ultrasound-imaging course held by Esaote S.p.A. engineers at the University of Genoa
 (MIDA Group). The labs cover the whole chain of an ultrasound scanner: transmit beam forming,
